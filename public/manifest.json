@@ -1,0 +1,21 @@
+{
+  "name": "Michi Money - Juego Educativo de Finanzas",
+  "short_name": "Michi Money",
+  "description": "Aprende educación financiera de manera divertida e interactiva",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#2563EB",
+  "theme_color": "#2563EB",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["education", "games"],
+  "lang": "es",
+  "dir": "ltr"
+}
