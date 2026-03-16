@@ -14,11 +14,10 @@ const characters = [
 
 interface ModalGanadorProps {
   isOpen: boolean
-  onClose: () => void
   winner: { name: string; customName: string | null; character: string | null; position: number; points: number; timeSpent: number } | undefined
 }
 
-export default function ModalGanador({ isOpen, onClose, winner }: ModalGanadorProps) {
+export default function ModalGanador({ isOpen, winner }: ModalGanadorProps) {
   if (!winner) return null
 
   const charImg = characters.find(c => c.name === winner.character)?.image

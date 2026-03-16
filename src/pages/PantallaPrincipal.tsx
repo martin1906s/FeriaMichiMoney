@@ -210,7 +210,7 @@ export default function PantallaPrincipal() {
 
       <ModalPregunta isOpen={modalOpen} onClose={() => setModalOpen(false)} onAnswer={handleAnswer} category={selectedCategory} />
       <ModalTurno isOpen={showTurnModal} onClose={() => setShowTurnModal(false)} currentPlayer={players[currentTurn]} />
-      {winner !== null && <ModalGanador isOpen={winner !== null} onClose={() => {}} winner={players[winner]} />}
+      {winner !== null && <ModalGanador isOpen={winner !== null} winner={players[winner]} />}
     </div>
   )
 }
